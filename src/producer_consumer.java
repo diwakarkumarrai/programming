@@ -31,7 +31,6 @@ class Producer_Consumer {
             }
         }
     }
-
     static class Consumer extends Thread {
         public void run() {
             try {
@@ -51,7 +50,6 @@ class Producer_Consumer {
             }
         }
     }
-
     public static void main(String[] args) {
         Producer p = new Producer();
         Consumer c = new Consumer();
